@@ -1,7 +1,7 @@
 # Environment / secrets
-.env
-assets/.env
-!assets/.env.example
+# .env
+# assets/.env
+# !assets/.env.example
 
 # Miscellaneous
 *.class
